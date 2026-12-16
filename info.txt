@@ -1,0 +1,6 @@
+commit: 96ae1cd69b9f3d445bf3e5e6b72c93eee72b3f41  version: 1.6.0  started: 2026-12-16T13:52:19Z
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+go version go1.24.13 darwin/arm64

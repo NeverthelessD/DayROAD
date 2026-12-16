@@ -1,0 +1,2 @@
+1189c473e0e6a0d936eaff7c209ba90422a964a5623823ed5ad60db4f11ca3ab  /Users/runner/work/DayROAD/DayROAD/ci-out/DayROAD-1.6.0.zip
+d086b96141b916f7e0563332ced50aac41f7e1b53c210fc35fcbafa8a74f03e1  /Users/runner/work/DayROAD/DayROAD/ci-out/DayROAD-first-install.zip

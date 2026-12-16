@@ -1,0 +1,4 @@
+2026/12/16 13:56:38 DayROAD 1.6.0 listening on 47951 (pid 9616, 지킴이 true)
+2026/12/16 13:56:44 pluginkit [-r /Users/runner/Library/Application Support/DayROAD/backup.noindex/DayROAD.app/Contents/PlugIns/DayROADWidget.appex]: exit status 1 remove: no plugin at /Users/runner/Library/Application Support/DayROAD/backup.noindex/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+2026/12/16 13:56:44 새 버전으로 바꿨어요 (한 번에 자리 바꾸기) · 위젯 등록
+2026/12/16 13:56:49 shutdown: 업데이트 후 다시 시작

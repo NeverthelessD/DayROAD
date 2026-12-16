@@ -1,0 +1,7 @@
+== Y) 업데이트 직후, 다시 시작 전
++    com.nevertheless-d.dayroad.widget(1.6.0)	863B6B2C-7BA8-408B-AFD4-7DCF84AA36D0	2026-12-16 13:56:44 +0000	/Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+ (1 plug-in)
+
+== Y) 9.9.9 로 다시 연 뒤
++    com.nevertheless-d.dayroad.widget(1.6.0)	8324A623-4803-484A-AD1D-CEC7AEF5C84F	2026-12-16 13:56:50 +0000	/Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+ (1 plug-in)

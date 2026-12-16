@@ -1,0 +1,147 @@
+12-16 13:54:13 [앱 4013] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:54:13 [앱 4013] 엔진 준비 (v1.6.0)
+12-16 13:54:13 [앱 4013] 엔진 켬 (지킴이 pid 4029)
+12-16 13:54:13 [지킴이 4029] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:54:13 [지킴이 4029] 엔진 켬 (pid 4030, 포트 자동)
+12-16 13:54:14 [앱 4013] 엔진 준비됨 (포트 47951)
+12-16 13:54:15 [앱 4013] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 다른 곳의 같은 위젯 1개를 맥에서 지움
+    - /Users/runner/work/DayROAD/DayROAD/build/sym/Release/DayROAD.app/Contents/PlugIns/DayROADWidget.appex · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:54:20 [앱 4013] 바탕화면 DayROAD 위젯(켬): 0개
+12-16 13:54:53 [앱 4013] 종료: 엔진을 끄는 중
+12-16 13:54:53 [지킴이 4029] 엔진이 정상적으로 끝났어요 (40s 동안 실행)
+12-16 13:54:53 [앱 4013] 종료 완료
+12-16 13:54:54 [앱 5946] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:54:54 [앱 5946] 엔진 켬 (지킴이 pid 5956)
+12-16 13:54:54 [지킴이 5956] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:54:54 [지킴이 5956] 엔진 켬 (pid 5957, 포트 자동)
+12-16 13:54:54 [앱 5946] 엔진 준비됨 (포트 47951)
+12-16 13:54:55 [앱 5946] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:00 [앱 5946] 바탕화면 DayROAD 위젯(켬): 0개 · 지난번 0개
+12-16 13:55:01 [앱 5946] 종료: 엔진을 끄는 중
+12-16 13:55:01 [지킴이 5956] 엔진이 정상적으로 끝났어요 (7s 동안 실행)
+12-16 13:55:02 [앱 5946] 종료 완료
+12-16 13:55:02 [앱 6368] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:02 [앱 6368] 엔진 켬 (지킴이 pid 6375)
+12-16 13:55:02 [지킴이 6375] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:02 [지킴이 6375] 엔진 켬 (pid 6376, 포트 자동)
+12-16 13:55:02 [앱 6368] 엔진 준비됨 (포트 47951)
+12-16 13:55:03 [앱 6368] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:08 [앱 6368] 바탕화면 DayROAD 위젯(켬): 0개 · 지난번 0개
+12-16 13:55:09 [앱 6368] 종료: 엔진을 끄는 중
+12-16 13:55:09 [지킴이 6375] 엔진이 정상적으로 끝났어요 (7s 동안 실행)
+12-16 13:55:09 [앱 6368] 종료 완료
+12-16 13:55:10 [앱 6507] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:10 [앱 6507] 엔진 켬 (지킴이 pid 6525)
+12-16 13:55:10 [지킴이 6525] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:10 [지킴이 6525] 엔진 켬 (pid 6526, 포트 자동)
+12-16 13:55:10 [앱 6507] 엔진 준비됨 (포트 47951)
+12-16 13:55:11 [앱 6507] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:17 [앱 6507] 바탕화면 DayROAD 위젯(켬): 0개 · 지난번 0개
+12-16 13:55:17 [앱 6507] 종료: 엔진을 끄는 중
+12-16 13:55:18 [지킴이 6525] 엔진이 정상적으로 끝났어요 (7s 동안 실행)
+12-16 13:55:18 [앱 6507] 종료 완료
+12-16 13:55:18 [앱 6681] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:18 [앱 6681] 엔진 켬 (지킴이 pid 6685)
+12-16 13:55:18 [지킴이 6685] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:18 [지킴이 6685] 엔진 켬 (pid 6686, 포트 자동)
+12-16 13:55:18 [앱 6681] 엔진 준비됨 (포트 47951)
+12-16 13:55:19 [앱 6681] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:25 [앱 6681] 바탕화면 DayROAD 위젯(켬): 0개 · 지난번 0개
+12-16 13:55:25 [앱 6681] 종료: 엔진을 끄는 중
+12-16 13:55:26 [지킴이 6685] 엔진이 정상적으로 끝났어요 (7s 동안 실행)
+12-16 13:55:26 [앱 6681] 종료 완료
+12-16 13:55:26 [앱 6922] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:26 [앱 6922] 엔진 켬 (지킴이 pid 6927)
+12-16 13:55:26 [지킴이 6927] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:26 [지킴이 6927] 엔진 켬 (pid 6929, 포트 자동)
+12-16 13:55:26 [앱 6922] 엔진 준비됨 (포트 47951)
+12-16 13:55:27 [앱 6922] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:27 [앱 6922] 주소로 열기: dayroad://week
+12-16 13:55:33 [앱 6922] 바탕화면 DayROAD 위젯(켬): 0개 · 지난번 0개
+12-16 13:55:51 [지킴이 6927] ⚠️ 엔진이 갑자기 꺼졌어요: 종료 코드 2, 24s 동안 실행
+----- 엔진 마지막 출력 -----
+2026/12/16 13:55:26 DayROAD 1.6.0 listening on 47951 (pid 6929, 지킴이 true)
+SIGSEGV: segmentation violation
+PC=0x18e4f13cc m=0 sigcode=2 addr=0x0
+
+goroutine 0 gp=0x10326e240 m=0 mp=0x10326ecc0 [idle]:
+runtime.pthread_cond_wait(0x10326f230, 0x10326f1f0)
+	runtime/sys_darwin.go:547 +0x20 fp=0x16d4d16d0 sp=0x16d4d16a0 pc=0x102985e30
+runtime.semasleep(0xffffffffffffffff)
+	runtime/os_darwin.go:72 +0x84 fp=0x16d4d1730 sp=0x16d4d16d0 pc=0x102961214
+runtime.notesleep(0x10326ee18)
+	runtime/lock_sema.go:62 +0xb8 fp=0x16d4d1770 sp=0x16d4d1730 pc=0x10293d1a8
+runtime.mPark(...)
+	runtime/proc.go:1919
+runtime.stopm()
+	runtime/proc.go:2950 +0x84 fp=0x16d4d17a0 sp=0x16d4d1770 pc=0x10296c004
+runtime.findRunnable()
+	runtime/proc.go:3699 +0x1030 fp=0x16d4d1910 sp=0x16d4d17a0 pc=0x10296de30
+runtime.schedule()
+	runtime/proc.go:4072 +0x94 fp=0x16d4d1950 sp=0x16d4d1910 pc=0x10296f2b4
+runtime.park_m(0x14000082e00)
+	runtime/proc.go:4201 +0x2b0 fp=0x16d4d19b0 sp=0x16d4d1950 pc=0x10296f790
+runtime.mcall()
+	runtime/asm_arm64.s:193 +0x54 fp=0x16d4d19c0 sp=0x16d4d19b0 pc=0x10299f5a4
+
+goroutine 1 gp=0x140000021c0 m=nil [IO wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xc8 fp=0x1400002b7d0 sp=0x1400002b7b0 pc=0x102999b88
+runtime.netpollblock(0x1400002b868?, 0x29f24e0?, 0x1?)
+	runtime/netpoll.go:575 +0x158 fp=0x1400002b810 sp=0x1400002b7d0 pc=0x1029603f8
+internal/poll.runtime_pollWait(0x10341dad0, 0x72)
+… (382줄 생략) …
+r26     0x1800
+r27     0x10325a000
+r28     0x10326e240
+r29     0x16d4d1630
+lr      0x18e53009c
+sp      0x16d4d15a0
+pc      0x18e4f13cc
+fault   0x0
+----------------------------
+12-16 13:55:51 [지킴이 6927] 엔진 켬 (pid 7565, 포트 47951)
+12-16 13:55:55 [앱 6922] 종료: 엔진을 끄는 중
+12-16 13:55:55 [지킴이 6927] 엔진이 정상적으로 끝났어요 (4s 동안 실행)
+12-16 13:55:55 [앱 6922] 종료 완료
+12-16 13:55:56 [앱 7664] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:56 [앱 7664] 엔진 켬 (지킴이 pid 7689)
+12-16 13:55:56 [지킴이 7689] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:56 [지킴이 7689] 엔진 켬 (pid 7690, 포트 자동)
+12-16 13:55:56 [앱 7664] 엔진 준비됨 (포트 47951)
+12-16 13:55:57 [앱 7664] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:55:57 [지킴이 7689] 엔진이 정상적으로 끝났어요 (1s 동안 실행)
+12-16 13:55:57 [앱 7664] 엔진이 끝나서 앱도 닫아요 (코드 0)
+12-16 13:55:58 [앱 7828] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:55:58 [앱 7828] 엔진 켬 (지킴이 pid 7851)
+12-16 13:55:58 [지킴이 7851] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:55:58 [지킴이 7851] 엔진 켬 (pid 7852, 포트 자동)
+12-16 13:55:58 [앱 7828] 엔진 준비됨 (포트 47951)
+12-16 13:56:00 [지킴이 7851] DayROAD 앱이 사라짐 → 엔진을 끄고 지킴이도 끝냅니다
+12-16 13:56:00 [지킴이 7851] 엔진을 껐어요 (신호 terminated 로 꺼짐)
+12-16 13:56:00 [앱 7911] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:56:01 [앱 7911] 엔진 켬 (지킴이 pid 7923)
+12-16 13:56:01 [지킴이 7923] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:56:01 [지킴이 7923] 엔진 켬 (pid 7924, 포트 자동)
+12-16 13:56:01 [앱 7911] 엔진 준비됨 (포트 47951)
+12-16 13:56:02 [앱 7911] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:56:02 [지킴이 7923] 엔진이 정상적으로 끝났어요 (1s 동안 실행)
+12-16 13:56:02 [앱 7911] 새 버전으로 다시 열어요
+12-16 13:56:02 [앱 7964] 시작 v1.6.0 · macOS 버전 15.8.3(빌드 24H241) · /Applications/DayROAD.app
+12-16 13:56:02 [앱 7964] 엔진 켬 (지킴이 pid 7967)
+12-16 13:56:02 [지킴이 7967] 시작 · 엔진 1.6.0 · darwin/arm64 · Dock 앱(DayROAD.app)이 켬
+12-16 13:56:02 [지킴이 7967] 엔진 켬 (pid 7968, 포트 자동)
+12-16 13:56:02 [앱 7964] 엔진 준비됨 (포트 47951)
+12-16 13:56:03 [앱 7964] 위젯 등록: LaunchServices 0 · 추가 0 · 사용 0 · 맥이 아는 위젯 1개
+    /Applications/DayROAD.app/Contents/PlugIns/DayROADWidget.appex
+12-16 13:56:05 [앱 7964] 종료: 엔진을 끄는 중
+12-16 13:56:05 [지킴이 7967] 엔진이 정상적으로 끝났어요 (3s 동안 실행)
+12-16 13:56:05 [앱 7964] 종료 완료
