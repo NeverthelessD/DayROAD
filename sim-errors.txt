@@ -1,0 +1,23 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-16 14:03:16.490 E  DayROAD[11000:8d0b] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-16 14:03:16.592 E  DayROAD[11000:8cf9] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:03:16.594 E  DayROAD[11000:8cf9] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:03:16.613 F  DayROAD[11000:8cf9] (libGSFont.dylib) GSFont: file already registered - "file:///Users/runner/Library/Developer/CoreSimulator/Devices/AD54B4A4-1DA5-4A6E-9046-C4506DFA7559/data/Containers/Bundle/Application/9677A2C0-1189-4A77-9EF9-A1D146DD5491/DayROAD.app/GowunBatang-Bold.ttf"
+2026-12-16 14:03:16.821 E  DayROAD[11000:8d0e] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-16 14:03:16.821 E  DayROAD[11000:8d0e] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-16 14:03:17.549 E  DayROAD[11000:8d0e] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-16 14:03:17.550 E  DayROAD[11000:8d0e] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-16 14:03:17.591 F  DayROAD[11000:8d0e] [com.apple.renderbox:error] building pipeline plane_color-ca16feba4 took 0.770985 seconds
+2026-12-16 14:03:19.161 E  DayROAD[11000:8d0b] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-16 14:03:59.717 E  DayROAD[11904:9d38] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-16 14:03:59.742 E  DayROAD[11904:9cf3] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:04:00.341 E  DayROAD[11904:9d41] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+2026-12-16 14:04:23.231 E  DayROAD[13107:a52c] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:04:40.005 E  DayROAD[14090:ae78] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:05:09.344 E  DayROAD[14971:bda0] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:05:24.604 E  DayROAD[16266:c41b] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:05:38.999 E  DayROAD[16901:c9f6] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:05:54.413 E  DayROAD[17574:d092] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:06:16.567 E  DayROAD[18865:dc77] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:06:42.646 E  DayROAD[20103:e8db] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled
+2026-12-16 14:07:11.577 E  DayROAD[21032:f245] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: client is not entitled

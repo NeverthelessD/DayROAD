@@ -1,0 +1,9 @@
+commit: 18059ddb89d32a7014b7dc535074388054278967  ios version: 1.1.0  started: 2026-12-16T13:54:34Z
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+Xcode 26.3
+Build version 17C529
+app: /Users/runner/work/DayROAD/DayROAD/build/dd/Build/Products/Debug-iphonesimulator/DayROAD.app
+iPhone 17 Pro / com.apple.CoreSimulator.SimRuntime.iOS-26-2

@@ -1,0 +1,11 @@
+com.neverthelessd.dayroad.iphone: 11000
+com.neverthelessd.dayroad.iphone: 11904
+com.neverthelessd.dayroad.iphone: 13107
+com.neverthelessd.dayroad.iphone: 14090
+com.neverthelessd.dayroad.iphone: 14971
+com.neverthelessd.dayroad.iphone: 16266
+com.neverthelessd.dayroad.iphone: 16901
+com.neverthelessd.dayroad.iphone: 17574
+com.neverthelessd.dayroad.iphone: 18865
+com.neverthelessd.dayroad.iphone: 20103
+com.neverthelessd.dayroad.iphone: 21032
