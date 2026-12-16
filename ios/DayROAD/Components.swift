@@ -179,6 +179,7 @@ struct QuickAddField: View {
     var onAdded: ((DTask) -> Void)? = nil
     @State private var text = ""
     @State private var skip: Set<String> = []
+    @State private var pick: String?          // time | due (도우미 창)
     @FocusState private var focused: Bool
 
     var parsed: Quick { QuickParse.parse(text, cats: store.cats, ws: store.weekStart, base: base, skip: skip) }
@@ -207,6 +208,7 @@ struct QuickAddField: View {
             .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(focused ? T.accent : T.line, lineWidth: 1.5))
 
             let p = parsed
+            if focused || !text.isEmpty { tools(p) }
             if !text.isEmpty && (!p.chips.isEmpty || !skip.isEmpty) {
                 FlowRow(spacing: 6, lineSpacing: 6) {
                     Text("알아들은 것").font(F.sans(12.5)).foregroundStyle(T.muted)
@@ -227,6 +229,67 @@ struct QuickAddField: View {
             }
         }
         .onChange(of: text) { _, v in if v.isEmpty { skip = [] } }
+        .sheet(item: Binding(get: { pick.map { DetailID(id: $0) } }, set: { pick = $0?.id })) { k in
+            let p = parsed
+            PickSheet(title: k.id == "time" ? "시간" : "언제까지", isTime: k.id == "time", value: (k.id == "time" ? p.time : p.due) ?? "", canClear: true) { v in
+                let rest = strip(k.id)
+                skip.remove(k.id)
+                if let v = v { set(rest + " " + (k.id == "time" ? QuickParse.timeText(v) : QuickParse.dueText(v))) } else { set(rest) }
+            }
+            .presentationDetents([.medium, .large])
+        }
+    }
+
+    func strip(_ kind: String) -> String {
+        QuickParse.parse(text, cats: store.cats, ws: store.weekStart, base: base, strip: kind).title
+    }
+
+    func set(_ v: String) {
+        text = v.replacingOccurrences(of: "\\s+", with: " ", options: .regularExpression).trimmingCharacters(in: .whitespaces)
+        if !text.isEmpty { text += " " }
+        focused = true
+    }
+
+    /// 도우미 줄: 분류 단추(누르면 #분류 를 넣고, 다시 누르면 빼요) · 시간 · 언제까지
+    @ViewBuilder func tools(_ p: Quick) -> some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 6) {
+                ForEach(store.cats) { c in
+                    let on = p.cat == c.id
+                    Button {
+                        skip.remove("cat")
+                        let rest = strip("cat")
+                        set(on ? rest : "#\(c.name.replacingOccurrences(of: " ", with: "")) " + rest)
+                    } label: {
+                        HStack(spacing: 6) {
+                            Circle().fill(T.cat(c.color)).frame(width: 8, height: 8)
+                            Text(c.name)
+                        }
+                        .font(F.sans(13, on ? .semibold : .medium)).foregroundStyle(on ? T.ink : T.muted)
+                        .padding(.horizontal, 11).frame(minHeight: 34)
+                        .background(Capsule().fill(on ? T.cat(c.color).opacity(0.16) : Color.clear))
+                        .overlay(Capsule().stroke(on ? T.cat(c.color).opacity(0.6) : T.line, lineWidth: 1))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(on ? "\(c.name) 분류 빼기" : "\(c.name) 분류로 넣기")
+                }
+                Rectangle().fill(T.line).frame(width: 1, height: 18).padding(.horizontal, 2)
+                toolButton(icon: "clock", label: p.time.map { Day.time($0) } ?? "시간", on: p.time != nil) { pick = "time" }
+                toolButton(icon: "calendar", label: p.due.map { Day.rel($0, ws: store.weekStart) + "까지" } ?? "언제까지", on: p.due != nil) { pick = "due" }
+            }
+            .padding(.horizontal, 2)
+        }
+    }
+
+    func toolButton(icon: String, label: String, on: Bool, _ f: @escaping () -> Void) -> some View {
+        Button(action: f) {
+            Label(label, systemImage: icon).labelStyle(TightLabel())
+                .font(F.sans(13, on ? .semibold : .medium)).foregroundStyle(on ? T.accentText : T.muted)
+                .padding(.horizontal, 11).frame(minHeight: 34)
+                .background(Capsule().fill(on ? T.accentSoft : Color.clear))
+                .overlay(Capsule().stroke(on ? T.accent.opacity(0.5) : T.line, lineWidth: 1))
+        }
+        .buttonStyle(.plain)
     }
 
     func add() {

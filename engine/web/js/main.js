@@ -181,12 +181,55 @@
       : S.view === 'someday' ? '언젠가 하고 싶은 일 — 예: 제주도 여행 계획'
         : S.view === 'today' && S.viewDate !== S.today ? `${DR.relDay(S.viewDate)}에 할 일 — 예: 오후 3시 치과`
           : '할 일을 적고 Enter — 예: 금요일까지 보고서, 매주 월 9시 회의';
-    if (!v.trim()) { box.innerHTML = ''; DR.qSkip.clear(); return; }
+    DR.updateQuickTools();
+    if (!v.trim()) { box.innerHTML = ''; DR.qSkip.clear(); DR.updateQuickTools(); return; }
     const p = DR.parseQuick(v, { ...ctx, skip: DR.qSkip });
     box.innerHTML = p.chips.length
       ? p.chips.map((c) => `<button type="button" class="chip qchip" data-skip="${c.k}" title="눌러서 빼면 이 글은 할 일 이름에 그대로 남아요" aria-label="${esc(c.label)} 빼기">${esc(c.label)}<span aria-hidden="true">×</span></button>`).join('') + '<span class="qhint">알아들은 것 · 잘못 알아들었으면 눌러서 빼세요</span>'
       : (DR.qSkip.size ? '<span class="qhint">뺀 것은 할 일 이름에 그대로 들어가요</span>' : '');
   };
+
+  // 빠른 추가 도우미: 분류 단추 · 시간 · 언제까지 (누르면 입력 칸 글에 넣어 줘요 — 다시 누르면 빼요)
+  DR.updateQuickTools = function () {
+    const box = $('#qTools');
+    if (!box) return;
+    const p = DR.parseQuick(qi.value || '', { ...DR.quickCtx(), skip: DR.qSkip });
+    const cats = S.cats.map((c) => `<button type="button" class="qt c-${c.color}" data-qcat="${c.id}" aria-pressed="${p.cat === c.id}" title="#${esc(c.name.replace(/\s+/g, ''))} 로 넣어요"><span class="dot"></span>${esc(c.name)}</button>`).join('');
+    box.innerHTML = cats + '<span class="qsep" aria-hidden="true"></span>'
+      + `<button type="button" class="qt" data-qt="time" aria-pressed="${!!p.time}">${DR.ICON.clock}${p.time ? esc(DR.fmtTime(p.time)) : '시간'}</button>`
+      + `<button type="button" class="qt" data-qt="due" aria-pressed="${!!p.due}">${DR.ICON.cal}${p.due ? esc(DR.relDay(p.due)) + '까지' : '언제까지'}</button>`;
+  };
+  const setQ = (v) => { qi.value = v.replace(/\s+/g, ' ').replace(/^\s+/, ''); DR.updateQuickChips(); qi.focus(); qi.setSelectionRange(qi.value.length, qi.value.length); };
+  $('#qTools').addEventListener('mousedown', (e) => { if (e.target.closest('button')) e.preventDefault(); }); // 입력 칸 포커스 유지
+  $('#qTools').addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const ctx = DR.quickCtx();
+    const v = qi.value;
+    if (b.dataset.qcat) {
+      const c = S.cats.find((x) => x.id === b.dataset.qcat);
+      const rest = DR.quickStrip(v, 'cat', ctx);
+      DR.qSkip.delete('cat');
+      return setQ(b.getAttribute('aria-pressed') === 'true' ? rest : `#${c.name.replace(/\s+/g, '')} ${rest}`);
+    }
+    if (b.dataset.qt === 'time') {
+      const cur = DR.parseQuick(v, ctx).time || '';
+      return DR.pickTime(b, cur, (t) => { DR.qSkip.delete('time'); setQ(`${DR.quickStrip(qi.value, 'time', ctx)} ${DR.quickTimeText(t)}`); },
+        { title: '시간', clearLabel: cur ? '시간 빼기' : '', onClear: () => setQ(DR.quickStrip(qi.value, 'time', ctx)) });
+    }
+    if (b.dataset.qt === 'due') {
+      const cur = DR.parseQuick(v, ctx).due || '';
+      const fri = (() => { const d = DR.pd(S.today); d.setDate(d.getDate() + ((5 - d.getDay() + 7) % 7)); return DR.fd(d); })();
+      const quick = [{ label: '오늘', value: S.today }, { label: '내일', value: DR.addDays(S.today, 1) }, { label: '이번 주 금요일', value: fri },
+        { label: '일주일 뒤', value: DR.addDays(S.today, 7) }];
+      if (cur) quick.push({ label: '언제까지 빼기', value: '' });
+      return DR.pickDate(b, cur, (d) => {
+        DR.qSkip.delete('due');
+        const rest = DR.quickStrip(qi.value, 'due', ctx);
+        setQ(d ? `${rest} ${DR.quickDueText(d)}` : rest);
+      }, quick);
+    }
+  });
 
   qi.addEventListener('input', DR.updateQuickChips);
   qi.addEventListener('keydown', async (e) => {

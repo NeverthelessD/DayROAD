@@ -122,6 +122,33 @@ enum SelfTest {
         q = QuickParse.parse("12월 25일 성탄 예배 오전 11시", cats: cats, ws: ws)
         check("빠른 추가: 12월 25일 오전 11시", q.title == "성탄 예배" && q.time == "11:00" && (q.date ?? "").hasSuffix("-12-25"))
 
+        // 1.1.0: 분류 · 마감 적는 법
+        let five = [DCategory(id: "s", name: "설교", color: "pink", order: 0), DCategory(id: "h", name: "학업", color: "green", order: 1),
+                    DCategory(id: "m", name: "사역", color: "gold", order: 2), DCategory(id: "p", name: "개인", color: "blue", order: 3),
+                    DCategory(id: "e", name: "그 외", color: "purple", order: 4)]
+        q = QuickParse.parse("#설교, 주일 본문 묵상", cats: five, ws: ws)
+        check("분류: #설교, 내용", q.cat == "s" && q.title == "주일 본문 묵상")
+        q = QuickParse.parse("[사역] 새가족 문자발송 오후 3시", cats: five, ws: ws)
+        check("분류: [사역] + 시간", q.cat == "m" && q.time == "15:00" && q.title == "새가족 문자발송")
+        q = QuickParse.parse("학업: 리포트 제출 금요일까지", cats: five, ws: ws)
+        check("분류: 학업: + 마감", q.cat == "h" && q.due == QuickParse.nextWd(today, 5) && q.title == "리포트 제출")
+        q = QuickParse.parse("개인, 은행 업무", cats: five, ws: ws)
+        check("분류: 개인, 내용", q.cat == "p" && q.title == "은행 업무")
+        q = QuickParse.parse("#그외 택배", cats: five, ws: ws)
+        check("분류: #그외 (띄어 쓴 이름)", q.cat == "e" && q.title == "택배")
+        q = QuickParse.parse("설교 준비하기", cats: five, ws: ws)
+        check("분류: 그냥 낱말은 그대로", q.cat == nil && q.title == "설교 준비하기")
+        q = QuickParse.parse("원고 D-3", cats: five, ws: ws)
+        check("마감: D-3", q.due == Day.addDays(today, 3) && q.title == "원고")
+        q = QuickParse.parse("보고서 마감 12/20", cats: five, ws: ws)
+        check("마감: 마감 12/20", (q.due ?? "").hasSuffix("-12-20") && q.title == "보고서")
+        q = QuickParse.parse("치과 3일 후 오후 2시 30분", cats: five, ws: ws)
+        check("날짜: 3일 후 · 2시 30분", q.date == Day.addDays(today, 3) && q.time == "14:30" && q.title == "치과")
+        q = QuickParse.parse("#설교, 원고 오후 3시 금요일까지", cats: five, ws: ws, strip: "time")
+        check("도우미: 시간만 빼기", q.title == "#설교, 원고 금요일까지")
+        q = QuickParse.parse("#설교, 원고 오후 3시 금요일까지", cats: five, ws: ws, strip: "cat")
+        check("도우미: 분류만 빼기", q.title == "원고 오후 3시 금요일까지")
+        check("도우미 글", QuickParse.timeText("15:30") == "오후 3시 30분" && QuickParse.timeText("09:00") == "오전 9시")
         check("날짜: 매달 31일 → 다음 달 말일", Day.nextOccurrence("2026-01-31", "monthly") == "2026-02-28")
         check("날짜: 평일 다음 차례 (금 → 월)", Day.nextOccurrence("2026-11-20", "weekdays") == "2026-11-23")
         check("날짜: 주 첫날 (일요일 시작)", Day.weekStartOf("2026-11-19", "sun") == "2026-11-15")

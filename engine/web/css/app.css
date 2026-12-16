@@ -208,6 +208,13 @@ input[type="time"].field { width: 128px; }
 .qchips .qchip:hover { filter: brightness(.96); }
 .qchips .qchip:hover span { opacity: 1; background: color-mix(in srgb, var(--accent) 20%, transparent); }
 .qhint { font-size: 12px; color: var(--muted); margin-left: 4px; }
+/* 빠른 추가 도우미 (v1.6.0): 분류 · 시간 · 언제까지 단추 — 누르면 입력 칸 글에 넣어 줘요 */
+.qtools { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 0 4px; }
+.qtools .qt { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 500; cursor: pointer; word-break: keep-all; }
+.qtools .qt:hover { color: var(--ink); background: var(--chip); }
+.qtools .qt[aria-pressed="true"] { color: var(--ink); background: color-mix(in srgb, var(--c, var(--accent)) 14%, transparent); border-color: color-mix(in srgb, var(--c, var(--accent)) 55%, transparent); font-weight: 600; }
+.qtools .qt svg { width: 14px; height: 14px; }
+.qtools .qsep { width: 1px; height: 16px; background: var(--line); margin: 0 4px; }
 
 .banner { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 12px; background: var(--carry-bg); color: var(--carry-fg); font-size: 13px; }
 .banner.upd { background: var(--accent-soft); color: var(--accent-t); }
